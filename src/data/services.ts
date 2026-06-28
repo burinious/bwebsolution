@@ -1,0 +1,58 @@
+export const services = [
+  {
+    title: "Website Design & Development",
+    summary: "Premium marketing websites engineered for trust, speed, SEO, and conversion.",
+    for: "Growth-focused businesses, institutions, founders, and service brands.",
+    benefit: "A stronger digital presence that turns attention into qualified conversations.",
+    deliverables: ["Conversion strategy", "Responsive UI", "CMS-ready pages", "Technical SEO"],
+  },
+  {
+    title: "Web Applications",
+    summary: "Custom portals, dashboards, workflow tools, and customer-facing software.",
+    for: "Teams outgrowing spreadsheets, manual admin, or disconnected SaaS tools.",
+    benefit: "Cleaner operations, faster decisions, and better customer experiences.",
+    deliverables: ["User flows", "Dashboards", "Role-based interfaces", "Integrations"],
+  },
+  {
+    title: "SaaS Development",
+    summary: "Product strategy, MVP engineering, subscriptions, onboarding, and scalable architecture.",
+    for: "Founders and businesses turning internal systems into marketable products.",
+    benefit: "A product foundation that can launch, learn, and scale with confidence.",
+    deliverables: ["MVP scope", "Product UI", "Billing flow", "Cloud deployment"],
+  },
+  {
+    title: "AI Automation",
+    summary: "AI assistants, document workflows, lead handling, content systems, and operations agents.",
+    for: "Organizations that want to remove repetitive work and improve response speed.",
+    benefit: "Lower manual workload with faster service delivery and consistent execution.",
+    deliverables: ["Automation map", "AI agent design", "Prompt systems", "Workflow testing"],
+  },
+  {
+    title: "Business Process Automation",
+    summary: "CRM, ERP, approvals, reporting, and internal operating systems tailored to your model.",
+    for: "Businesses with recurring processes, handoffs, approvals, and reporting needs.",
+    benefit: "Structured operations that reduce errors and expose business performance clearly.",
+    deliverables: ["Process audit", "CRM/ERP modules", "Reports", "Team training"],
+  },
+  {
+    title: "School & Institutional Systems",
+    summary: "Digital platforms for admissions, records, payments, communication, and administration.",
+    for: "Schools, NGOs, churches, public institutions, and multi-location organizations.",
+    benefit: "Better visibility, fewer administrative bottlenecks, and modern stakeholder service.",
+    deliverables: ["Portals", "Student records", "Payment flows", "Admin dashboards"],
+  },
+  {
+    title: "E-commerce",
+    summary: "Online storefronts, product catalogs, checkout flows, inventory logic, and analytics.",
+    for: "Retailers, distributors, service sellers, and product-led brands.",
+    benefit: "A selling engine that improves trust, discoverability, and purchase flow.",
+    deliverables: ["Storefront", "Checkout", "Inventory setup", "Analytics"],
+  },
+  {
+    title: "Cloud, Maintenance & Support",
+    summary: "Deployment, monitoring, backups, performance tuning, security reviews, and ongoing care.",
+    for: "Organizations that need reliable systems without internal engineering overhead.",
+    benefit: "More uptime, fewer surprises, and a long-term partner for continuous improvement.",
+    deliverables: ["Cloud setup", "Monitoring", "Backups", "Support retainers"],
+  },
+];

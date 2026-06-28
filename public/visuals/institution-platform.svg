@@ -1,0 +1,12 @@
+<svg width="1000" height="760" viewBox="0 0 1000 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="760" rx="44" fill="#081820"/>
+  <rect x="100" y="110" width="800" height="540" rx="34" fill="#0F2430" stroke="#FFFFFF" stroke-opacity=".1"/>
+  <rect x="150" y="170" width="220" height="420" rx="24" fill="#FFFFFF" fill-opacity=".06"/>
+  <rect x="410" y="170" width="440" height="180" rx="24" fill="#10B981" fill-opacity=".12" stroke="#34D399" stroke-opacity=".4"/>
+  <rect x="410" y="390" width="200" height="200" rx="24" fill="#FFFFFF" fill-opacity=".06"/>
+  <rect x="650" y="390" width="200" height="200" rx="24" fill="#FFFFFF" fill-opacity=".06"/>
+  <path d="M190 230h130M190 285h90M190 340h120M455 250h280M455 295h210M455 475h100M695 475h100" stroke="#D1FAE5" stroke-opacity=".8" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="520" cy="515" r="40" fill="#34D399" fill-opacity=".2" stroke="#34D399"/>
+  <circle cx="760" cy="515" r="40" fill="#34D399" fill-opacity=".2" stroke="#34D399"/>
+  <text x="150" y="95" fill="#D1FAE5" font-family="Arial, sans-serif" font-size="30" font-weight="700">Institutional Platform</text>
+</svg>
